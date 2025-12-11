@@ -17,7 +17,7 @@ export class CodeExecutor {
     const startTime = Date.now()
     
     return new Promise((resolve) => {
-      const pythonProcess = spawn('python3', ['-c', code], {
+      const pythonProcess = spawn('python', ['-c', code], {
         timeout: EXECUTION_TIMEOUT,
         stdio: ['pipe', 'pipe', 'pipe'],
       })
@@ -154,8 +154,7 @@ export class CodeExecutor {
   }
   
   static async executeCode(code: string, language: string): Promise<ExecutionResult> {
-    // Basic input validation
-    if (!code || !code.trim()) {
+    if (!code || !code.trim()) {      // validation
       return {
         success: false,
         error: 'No code provided',
@@ -171,7 +170,7 @@ export class CodeExecutor {
       }
     }
     
-    // Security checks for dangerous patterns
+    // dangerous pattern securty
     const dangerousPatterns = [
       /import\s+os/i,
       /import\s+subprocess/i,

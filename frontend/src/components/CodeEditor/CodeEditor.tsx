@@ -36,7 +36,7 @@ export default function CodeEditor({ language, value, onChange, onMount }: CodeE
         onMount={handleEditorDidMount}
         theme="vs-dark"
         options={{
-          minimap: { enabled: false },
+          minimap: { enabled: true },
           fontSize: 14,
           lineNumbers: 'on',
           roundedSelection: false,

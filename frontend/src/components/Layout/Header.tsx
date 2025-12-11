@@ -54,7 +54,7 @@ export default function Header() {
           <div className="md:hidden py-4 border-t border-gray-200 animate-fade-in">
             <nav className="flex flex-col space-y-4">
               <Link 
-                href="/" 
+                href="/"  
                 className="text-gray-700 hover:text-primary-600 transition-colors duration-200"
                 onClick={() => setIsMenuOpen(false)}
               >

@@ -15,7 +15,7 @@ export const errorHandler = (
   let statusCode = err.statusCode || 500
   let message = err.message || 'Internal Server Error'
   
-  // Log error for debugging
+  // Log error for debug
   console.error('Error:', {
     message: err.message,
     stack: err.stack,
@@ -25,8 +25,7 @@ export const errorHandler = (
     timestamp: new Date().toISOString(),
   })
   
-  // Handle specific error types
-  if (err.name === 'ValidationError') {
+  if (err.name === 'ValidationError') {    // Handle specific error types
     statusCode = 400
     message = 'Validation Error'
   }

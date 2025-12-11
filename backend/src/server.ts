@@ -15,7 +15,7 @@ import submissionRoutes from './routes/submissionRoutes'
 dotenv.config()
 
 const app = express()
-const PORT = process.env.PORT || 3001
+const PORT = process.env.PORT || 8989
 
 // Security middleware
 app.use(helmet())
@@ -90,9 +90,9 @@ async function startServer() {
     await connectDatabase()
     
     app.listen(PORT, () => {
-      console.log(`🚀 Server running on port ${PORT}`)
-      console.log(`📚 API Documentation: http://localhost:${PORT}/api-docs`)
-      console.log(`🏥 Health Check: http://localhost:${PORT}/health`)
+      console.log(`Server running on port ${PORT}`)
+      console.log(`API Documentation: http://localhost:${PORT}/api-docs`)
+      console.log(`Health Check: http://localhost:${PORT}/health`)
     })
   } catch (error) {
     console.error('Failed to start server:', error)
