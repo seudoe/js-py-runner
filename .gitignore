@@ -1,5 +1,9 @@
-backend/node_modules
-frontend/node_modules
+node_modules
+.next
+out
+dist
+tsconfig.tsbuildinfo
 
-backend/.env
-frontend/.enc.local
+.env
+.env.local
+.env.*.local
